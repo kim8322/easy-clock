@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title> Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+    <p class="name">EDDARIF HICHAM </p>
+    <main class="container">
+        <div class="date-wrapper">
+            <h1 class="day" id="day">
+                <span id="date-text"></span>
+                <span id="year-text"></span>
+            </h1>
+        </div>
+        <div class="box">
+            <div class="clock">
+                <div class="front-clock">
+                    <div id="hour">00</div>
+                    <p>hour</p>
+                </div>
+            </div>
+
+            <div class="clock">
+                <div class="front-clock">
+                    <div id="minute">00</div>
+                    <p>minutes</p>
+                </div>
+            </div>
+
+            <div class="clock">
+                <div class="front-clock">
+                    <div id="second">00</div>
+                    <p>seconds</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alarm Settings Section -->
+        <div class="alarm-controls">
+            <button id="alarm-btn" title="Set Alarm">🔔 Set Alarm</button>
+            <div id="alarm-display" style="display: none;">
+                Alarm set for: <span id="alarm-val"></span>
+            </div>
+        </div>
+
+        <div id="alarm-modal" class="modal">
+            <div class="modal-content">
+                <h3>Set Alarm Time</h3>
+                <div class="alarm-inputs">
+                    <input type="number" id="alarm-h" placeholder="HH" min="0" max="23">
+                    <span>:</span>
+                    <input type="number" id="alarm-m" placeholder="MM" min="0" max="59">
+                </div>
+                <div class="modal-btns">
+                    <button id="set-alarm-confirm">Confirm</button>
+                    <button id="test-sound">🔊 Test</button>
+                    <button id="close-modal">Cancel</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="ringing-panel" class="ringing-glass" style="display: none;">
+            <h2>⏰ Time's Up!</h2>
+            <button id="stop-alarm">Stop Alarm</button>
+        </div>
+
+    </main>
+    <audio id="alarm-sound" loop>
+        <source src="electronic-alarm-clock-buzz-sfx-sound-effect-17-audiotrimmer.mp3" type="audio/mp3">
+    </audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
